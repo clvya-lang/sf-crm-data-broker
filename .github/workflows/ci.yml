@@ -1,0 +1,17 @@
+name: Validate SFDX Metadata
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify Full-Stack SFDX Project Structure
+        run: |
+          test -f sfdx-project.json
+          test -d force-app/main/default/objects
+          test -d force-app/main/default/classes
+          test -d force-app/main/default/triggers
+          test -d force-app/main/default/flows
+          test -d force-app/main/default/flexipages
+          test -f data/sample-data-plan.json
+          echo "Full-stack SFDX project structure validated successfully."

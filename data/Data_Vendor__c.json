@@ -1,0 +1,26 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Data_Vendor__c",
+        "referenceId": "Data_Vendor__cRef1"
+      },
+      "Name": "Meridian Intent Data",
+      "Vendor_Tier__c": "Enterprise",
+      "Compliance_Status__c": "Verified",
+      "Rev_Share_Percent__c": 25.0,
+      "Primary_Domain__c": "meridian-intent.io"
+    },
+    {
+      "attributes": {
+        "type": "Data_Vendor__c",
+        "referenceId": "Data_Vendor__cRef2"
+      },
+      "Name": "CivicPulse Analytics",
+      "Vendor_Tier__c": "Mid-Market",
+      "Compliance_Status__c": "Verified",
+      "Rev_Share_Percent__c": 20.0,
+      "Primary_Domain__c": "civicpulse.org"
+    }
+  ]
+}

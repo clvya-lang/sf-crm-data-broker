@@ -1,0 +1,28 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Data_Asset__c",
+        "referenceId": "Data_Asset__cRef1"
+      },
+      "Name": "US B2B Technographics Feed",
+      "Data_Vendor__c": "@Data_Vendor__cRef1",
+      "Record_Count__c": 4500000,
+      "Contains_PII__c": false,
+      "Refresh_Cadence__c": "Weekly",
+      "Readiness_Score__c": 92.5
+    },
+    {
+      "attributes": {
+        "type": "Data_Asset__c",
+        "referenceId": "Data_Asset__cRef2"
+      },
+      "Name": "Regional SMB Credit Signals",
+      "Data_Vendor__c": "@Data_Vendor__cRef2",
+      "Record_Count__c": 850000,
+      "Contains_PII__c": true,
+      "Refresh_Cadence__c": "Monthly",
+      "Readiness_Score__c": 84.0
+    }
+  ]
+}

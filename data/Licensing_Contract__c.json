@@ -1,0 +1,28 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Licensing_Contract__c",
+        "referenceId": "Licensing_Contract__cRef1"
+      },
+      "Name": "LC-2026-001 Enterprise Tech Feed",
+      "Data_Asset__c": "@Data_Asset__cRef1",
+      "Annual_License_Fee__c": 120000.0,
+      "Contract_Status__c": "Active",
+      "Expiration_Date__c": "2027-12-31",
+      "Fee_Disclosed__c": true
+    },
+    {
+      "attributes": {
+        "type": "Licensing_Contract__c",
+        "referenceId": "Licensing_Contract__cRef2"
+      },
+      "Name": "LC-2026-002 SMB Credit License",
+      "Data_Asset__c": "@Data_Asset__cRef2",
+      "Annual_License_Fee__c": 48000.0,
+      "Contract_Status__c": "Legal Review",
+      "Expiration_Date__c": "2027-06-30",
+      "Fee_Disclosed__c": true
+    }
+  ]
+}

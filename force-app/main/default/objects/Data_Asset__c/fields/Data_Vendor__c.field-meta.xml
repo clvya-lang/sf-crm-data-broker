@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Data_Vendor__c</fullName>
+    <label>Data Vendor</label>
+    <type>Lookup</type>
+    <referenceTo>Data_Vendor__c</referenceTo>
+    <relationshipName>Data_Assets</relationshipName>
+    <relationshipLabel>Data Assets</relationshipLabel>
+</CustomField>

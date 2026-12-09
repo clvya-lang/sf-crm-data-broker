@@ -1,0 +1,15 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Consent_Audit_Log__c",
+        "referenceId": "Consent_Audit_Log__cRef1"
+      },
+      "Name": "AUD-2026-CCPA-01",
+      "Data_Asset__c": "@Data_Asset__cRef1",
+      "Regulation__c": "CCPA",
+      "Audit_Result__c": "Passed",
+      "Audit_Date__c": "2026-11-15"
+    }
+  ]
+}
